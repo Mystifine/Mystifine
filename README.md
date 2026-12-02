@@ -1,28 +1,30 @@
-# 💫 About Me:
-My name is Iverson Jiang and I'm a third year student pursuing a degree in computer science with a concentration in Big Data Systems. I like to make games in my free time.
+# Iverson Jiang
 
+CS student, Big Data Systems concentration. I make Roblox games, and most of the code I write is for Roblox.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) 
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) 
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) 
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) 
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) 
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+## What I'm good at
+
+**Roblox and Luau.** This is where most of my hours go. I build the systems games run on: player data, networking, reactive UI and Studio plugins. I work in Rojo with Wally, Selene and Lune, and my libraries have tests.
+
+## What I can do, but I'm still learning
+
+- **Python:** scripts, school projects, small Flask and FastAPI backends
+- **AWS, Terraform and Docker:** two projects on Lambda, ECS Fargate and DynamoDB. I can build and debug them, but I'm not a cloud engineer.
+- **Git and GitHub Actions**
+
+## What I've only touched
+
+School or hackathon level: C, React, Next.js, Express, SQL, MongoDB, Firebase, OpenCV, scikit-learn.
+
+I build with AI coding agents (Claude Code and Codex) and have written skills for both.
+
+## Projects
+
+- **[SoulStore](https://github.com/Mystifine/SoulStore):** Roblox player data module with session locking, autosave and safe shutdown. Load-tested on simulated 200-player servers. Published on Wally.
+- **[Pulse](https://github.com/Mystifine/Pulse):** reactive state and animation library for Roblox UI.
+- **[MysLib](https://github.com/Mystifine/MysLib):** my Luau utility library (signals, cleanup, hitboxes, helpers), with tests.
+- **[ModelLens](https://github.com/Mystifine/ModelLens):** Studio plugin that renders model thumbnails. On the Roblox Creator Store.
+- **[RobloxDevSkill](https://github.com/Mystifine/RobloxDevSkill):** agent skill that teaches Claude Code and Codex how to build Roblox games.
+- **[Serverless-Minecraft-AWS](https://github.com/Mystifine/Serverless-Minecraft-AWS):** modded Minecraft server that starts when someone connects and shuts itself down when empty.
+
+Most of my games are in private repos.
